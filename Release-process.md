@@ -7,7 +7,7 @@ Release steps include:
   - `make dist; make check; make dist-examples; make dist-apidoc; make serve`
   - check examples both in development and hosted modes
 - Add the release to github
-  - mentioning the OL3 and Cesium version we compiled with
-  - adding a zip of the dist directory previously renamed to `ol3-cesium-v1.XX`
+  - mentioning in the description the OL3 and Cesium version we compiled with
+  - adding the zip generatied by `VERSION=ol3-cesium-v1.XX && cp -R dist/ $VERSION && zip -r $VERSION.zip $VERSION`
 - Update github.io examples by calling `build/publish-website.sh`
 - Announce the release
