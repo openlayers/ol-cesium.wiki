@@ -8,7 +8,7 @@ To prevent this compilation error we set the brokenClosureRequiresLevel compiler
 building our own  version of the compiler.
 
 Building the compiler:
-
+```
 $ git clone git@github.com:google/closure-compiler.git
 $ # edit the CompilerOptions.java file and set `brokenClosureRequiresLevel` to
 $ # `CheckLevel.OFF` in the `CompilerOptions` constructor.
@@ -18,3 +18,4 @@ $ cp build/compiler.jar compiler-20140611/
 $ zip -r compiler-20140611.zip compiler-20140611 
 adding: compiler-20140611/ (stored 0%)
 adding: compiler-20140611/compiler.jar (deflated 9%)
+```
