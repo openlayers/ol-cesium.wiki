@@ -4,7 +4,7 @@ Release steps include:
 - Update Ol3 and Cesium dependencies to latest stable version
 - Check the Cesium CHANGES.md for API changes and update the Cesium externs
 - Compile from scratch and run all tests:
-  - `make dist; make check; make dist-examples; make dist-apidoc; make serve`
+  - `make dist && make check && make dist-examples && make dist-apidoc && make serve`
   - check examples both in development and hosted modes
 - Add the release to github
   - mentioning in the description the OL3 and Cesium version we compiled with
