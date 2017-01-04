@@ -1,1 +1,1 @@
-See https://github.com/openlayers/ol3-cesium/RELEASE.md.
+See https://github.com/openlayers/ol3-cesium/blob/master/RELEASE.md.
