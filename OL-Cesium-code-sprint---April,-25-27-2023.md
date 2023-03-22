@@ -1,3 +1,8 @@
+# OL-Cesium
+
+OL-Cesium is a library that uses CesiumJS to bring 3D to an OpenLayers application.
+It is written in javascript and is purely frontend.
+
 # A great opportunity for you
 
 The 3 days code sprint will happen on April, 25-27 2023.
