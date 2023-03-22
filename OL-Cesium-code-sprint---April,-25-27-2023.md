@@ -44,9 +44,9 @@ Please fill in the following form: https://docs.google.com/forms/d/e/1FAIpQLSfr5
 # Registering
 
 First fill-in the form above so that I can know about your participation.
+
 Then, register on https://developer.ogc.org/sprints/20/
 
 # Questions
 
-Something not clear?
-Then reach to me: guillaume.beraudo@camptocamp.com
+If something not clear you can reach to me: guillaume.beraudo@camptocamp.com
