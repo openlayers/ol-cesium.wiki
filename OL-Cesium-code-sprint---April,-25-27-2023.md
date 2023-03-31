@@ -19,10 +19,6 @@ Concretly, we will have 2 kinds of content:
 To make this a success, I need your inputs.
 Please fill in the following form: https://docs.google.com/forms/d/e/1FAIpQLSfr54pxWEewafW6N5SIWJMCOW40ivlQodkMKtL-6l7kxt9xVQ/viewform
 
-# Participants
-
-- Guillaume Beraudo - @gberaudo - OL-Cesium maintainer
-
 # Ideas for discussions
 
 - project gouvernance / maintainership
